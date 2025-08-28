@@ -1,0 +1,55 @@
+[
+    {
+      "produtos": {
+        "prod123": "notebook dell",
+        "prod124": "tablet samsung",
+        "prod125": "smartphone iphone",
+        "prod126": "monitor LG",
+        "prod127": "caixa de som JBL"
+      }
+    },
+    {
+      "vendedor": {
+        "vend456": "BRAS",
+        "vend457": "CUBAS",
+        "vend458": "SHIBATA DA SILVA"
+      }
+    },
+    {
+      "preco": {
+        "preco789": "2550.00",
+        "preco790": "3199.00",
+        "preco791": "1999.00",
+        "preco788": "899.00",
+        "preco787": "499.00"
+      }
+    },
+    {
+      "imagemProdutos": {
+        "imagem001": "<img src='img/NOOT.jpg'>",
+        "imagem002": "<img src='img/TABLET.jpg'>",
+        "imagem003": "<img src='img/nokia.jpg'>",
+        "imagem004": "<img src='img/pc.jpg'>",
+        "imagem005": "<img src='img/play5.jpg'>"
+      }
+    },
+    {
+      "nomedocliente": {
+        "cliente001": "João",
+        "cliente002": "Matheus",
+        "cliente003": "Lucas",
+        "cliente004": "Fernanda",
+        "cliente005": "Rafael"
+      }
+    },
+    {
+      "vendido": {
+        "vendido001": "Vendido",
+        "vendido002": "Vendido",
+        "vendido003": "Vendido",
+        "vendido004": "Vendido",
+        "vendido005": "Vendido"
+      }
+    }
+  ]
+  
